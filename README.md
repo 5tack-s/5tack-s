@@ -32,6 +32,14 @@ I'm a full stack developer currently studying Software Engineering.
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
+
+<h2> 📝 Learning</h2>
+
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/output/github-snake.svg">
@@ -47,6 +55,8 @@ I'm a full stack developer currently studying Software Engineering.
     srcset="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.stats.svg"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
+
+  
   <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.stats.svg" alt="Github Stats" />
 </picture>
 
@@ -61,6 +71,5 @@ I'm a full stack developer currently studying Software Engineering.
   />
   <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.top-langs.svg" alt="Language Stats" />
 </picture>
-
 <hr/>
 
