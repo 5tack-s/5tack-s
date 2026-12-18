@@ -1,6 +1,9 @@
-Hello 👋
+# Hello 👋
 
-I'm a full stack developer currently studying Software Engineering.
+I'm a Software Engineering undergraduate and IT technician interested in backend development, Linux systems, networking and cross-platform applications.
+
+Most of my repositories are personal projects, experiments
+and things I've built while learning new technologies.
 
 <h2> 📝 Languages </h2>
 
