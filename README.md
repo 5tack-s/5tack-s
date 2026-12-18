@@ -60,7 +60,7 @@ and things I've built while learning new technologies.
   />
 
   
-  <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.stats.svg" alt="Github Stats" />
+  <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.stats.svg" height="165" alt="Github Stats" />
 </picture>
 
 <picture>
@@ -72,7 +72,7 @@ and things I've built while learning new technologies.
     srcset="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.top-langs.svg"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
-  <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.top-langs.svg" alt="Language Stats" />
+  <img src="https://raw.githubusercontent.com/5tack-s/5tack-s/refs/heads/main/profile/light.top-langs.svg" height="165" alt="Language Stats" />
 </picture>
 <hr/>
 
